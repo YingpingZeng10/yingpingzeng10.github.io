@@ -1,6 +1,6 @@
 ---
 title: "GlobalLiner: Bi-Convex Relaxation for Large-Scale Line-based Bundle Adjustment"
-date: 2026-12-09 09:00:00 +0800
+date: 2026-12-04 09:00:00 +0800
 categories: [Research, Projects]
 tags: [3d-vision, bundle-adjustment, convex-optimization]
 description: "An alternating convex-relaxation solver for jointly estimating camera poses and 3D lines, with improved robustness to initialization and scalable optimization."
