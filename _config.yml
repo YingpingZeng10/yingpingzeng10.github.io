@@ -159,8 +159,8 @@ pwa:
 
 paginate: 10
 
-# The base URL of your site
-baseurl: "https://yingpingzeng10.github.io"
+# The site subpath, not the domain. Keep empty for a username.github.io site.
+baseurl: ""
 
 # ------------ The following options are not recommended to be modified ------------------
 
