@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Yingping Zeng avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#164e63"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#bg)"/>
+  <circle cx="120" cy="95" r="42" fill="#f6e7d2"/>
+  <path d="M73 92c4-38 30-59 58-59 31 0 52 22 57 58-19-15-35-22-56-22-20 0-38 8-59 23z" fill="#132f3a"/>
+  <path d="M55 202c9-44 34-67 65-67s56 23 65 67" fill="#f6e7d2"/>
+  <path d="M52 222c7-49 33-76 68-76s61 27 68 76" fill="#e8f1ee"/>
+  <text x="120" y="218" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#164e63">YZ</text>
+</svg>
