@@ -6,4 +6,8 @@ order: 4
 
 Welcome to my personal website.
 
-Content is on the way. I will share my background, projects, learning notes, and contact information here.
+## Selected work
+
+[**GlobalLiner**](/posts/globalliner/) explores bi-convex relaxation for large-scale line-based bundle adjustment, jointly estimating camera poses and 3D line structure from multi-view observations.
+
+Find the project overview and results on the [Projects](/projects/) page.
