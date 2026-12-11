@@ -30,3 +30,6 @@ assets/js/dist
 *~
 .DS_Store
 Thumbs.db
+
+# Personal documents — never commit resumes or documents with private contact details
+/*.pdf
