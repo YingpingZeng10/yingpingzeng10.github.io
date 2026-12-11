@@ -5,7 +5,7 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-I am a master's student in **Control Science and Engineering** at **Hunan University**. My work sits at two ends of the same problem: deriving the geometry that lets a robot trust what it sees, and building the systems that let it act on what it sees.
+I am a master's student in at **Hunan University**. My work sits at two ends of the same problem: deriving the geometry that lets a robot trust what it sees, and building the systems that let it act on what it sees.
 
 ## Research interests
 
@@ -38,10 +38,8 @@ Find the full list on the [Projects](/projects/) page.
 ## Honors
 
 - **Third place**, ICRA × WBCD 2026 Bimanual Robot Challenge (Shanghai round) — team award.
-- Graduate Academic Scholarship (First Class), 2024 and 2025; ranked first in the major.
 - Second prize, 17th National University Student Intelligent Car Competition, Baidu Smart Transportation track (regional), 2022.
 - Project lead, National Innovation and Entrepreneurship Training Program — "Intelligent patrol robot for epidemic prevention scenarios", rated *Good* on completion.
-- Recommended for graduate study without entrance examination (推免), Hunan University.
 
 ## Toolbox
 
