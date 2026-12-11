@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw: An Agent System for Embodied Instruction Following"
 date: 2026-04-18 10:00:00 +0800
-categories: [Systems]
+categories: [Systems, Embodied Agents]
 tags: [embodied-ai, agents, unitree-g1, ros2]
 description: "Integrating the OpenClaw agent framework with a Unitree G1 so that natural-language instructions reach real robot execution through a shared skill layer."
 toc: true

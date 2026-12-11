@@ -1,7 +1,7 @@
 ---
 title: "ICRA × WBCD 2026: Dual-Arm Picking with a Unitree G1"
 date: 2026-06-20 10:00:00 +0800
-categories: [Systems]
+categories: [Systems, Manipulation]
 tags: [embodied-ai, manipulation, unitree-g1, reinforcement-learning]
 description: "A dual-arm logistics picking system on the Unitree G1 that handles shelves at several heights, with a VR teleoperation path and an RL-based grasp policy. Third place, Shanghai round."
 toc: true

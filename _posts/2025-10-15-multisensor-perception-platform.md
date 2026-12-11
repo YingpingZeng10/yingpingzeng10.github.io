@@ -1,7 +1,7 @@
 ---
 title: "A Multi-Sensor Fusion Perception Platform"
 date: 2025-10-15 10:00:00 +0800
-categories: [Systems]
+categories: [Systems, Perception]
 tags: [multi-sensor-fusion, lidar, event-camera, slam]
 description: "Bringing LiDAR, RGB, event, and inertial sensing into one time-aligned, spatially calibrated frame, and running LiDAR-inertial odometry on top of it."
 toc: true

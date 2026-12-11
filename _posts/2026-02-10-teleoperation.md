@@ -1,7 +1,7 @@
 ---
 title: "Teleoperation for a Humanoid: VR Whole-Body and Vision-Only"
 date: 2026-02-10 10:00:00 +0800
-categories: [Systems]
+categories: [Systems, Teleoperation]
 tags: [teleoperation, embodied-ai, smpl, unitree-g1]
 description: "Two pipelines for turning human motion into robot motion — a VR tracking path for whole-body control, and a single-RGB-camera path built on SMPL motion estimation."
 toc: true
